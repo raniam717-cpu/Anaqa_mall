@@ -33,6 +33,15 @@ jobs:
 
       - name: Build website
         run: npm run build
+        env:
+          VITE_APPWRITE_ENDPOINT: https://fra.cloud.appwrite.io/v1
+          VITE_APPWRITE_PROJECT_ID: 6b130997003821ae6f48
+          VITE_APPWRITE_DATABASE_ID: 6b130c250033f8ae2359
+          VITE_APPWRITE_PRODUCTS_TABLE_ID: 6b130c6600023a7cdd96
+          VITE_APPWRITE_CATEGORIES_TABLE_ID: 6b1328c5000eb5adab83
+          VITE_APPWRITE_ORDERS_TABLE_ID: 6b1329a9000e81be330d
+          VITE_APPWRITE_STORAGE_BUCKET_ID: product-images
+          VITE_WHATSAPP_NUMBER: 218919017929
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
