@@ -47,7 +47,12 @@ const seedProducts = [
     description: 'مجموعة عناية يومية لتدليل بشرتك.', stock: 9, active: true, featured: false,
   },
 ];
-
+{
+  title: 'مستلزمات مطبخ',
+  sub: 'كل ما تحتاجينه لمطبخك',
+  image: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=1000&q=85',
+  icon: ShoppingBag
+},
 const categories = [
   { title: 'ملابس نسائية', sub: 'أناقة تليق بكِ', image: 'https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85', icon: Sparkles },
   { title: 'ملابس أطفال', sub: 'راحة وأناقة للصغار', image: 'https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?auto=format&fit=crop&w=1000&q=85', icon: Baby },
