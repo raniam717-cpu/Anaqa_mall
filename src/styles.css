@@ -411,3 +411,387 @@ img { display: block; max-width: 100%; }
   .form-two { gap: 8px; }
   .quick-actions { flex-direction: column; }
 }
+/* =========================================
+   RESPONSIVE DESIGN - ANAQA MALL
+   تحسين التوافق مع الهاتف والتابلت والكمبيوتر
+========================================= */
+
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+}
+
+body {
+  overflow-x: clip;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* الشاشات المتوسطة - التابلت */
+@media (min-width: 681px) and (max-width: 950px) {
+
+  .site-header {
+    gap: 14px;
+    padding-right: 3%;
+    padding-left: 3%;
+  }
+
+  .hero-section {
+    min-height: 430px;
+  }
+
+  .hero-content {
+    width: 52%;
+    margin-right: 24%;
+    padding-top: 65px;
+  }
+
+  .hero-content h1 {
+    font-size: 40px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .section-wrap {
+    width: calc(100% - 44px);
+  }
+
+}
+
+/* الهواتف */
+@media (max-width: 680px) {
+
+  /* الهيدر */
+  .site-header {
+    width: 100%;
+    min-height: 70px;
+    padding: 9px 13px;
+    gap: 8px;
+  }
+
+  .brand {
+    gap: 7px;
+  }
+
+  .brand-mark {
+    width: 37px;
+    height: 37px;
+  }
+
+  .brand-copy strong {
+    font-size: 16px;
+  }
+
+  .brand-copy small {
+    font-size: 7px;
+  }
+
+  .search-box {
+    width: 100%;
+    min-width: 0;
+    height: 40px;
+  }
+
+  /* القائمة */
+  .main-nav.open {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    padding: 8px 15px;
+  }
+
+  /* الواجهة الرئيسية - أهم تعديل */
+  .hero-section {
+    width: 100%;
+    min-height: 440px;
+    height: auto;
+  }
+
+  .hero-photo {
+    background-size: cover;
+    background-position: center 42%;
+  }
+
+  .hero-shade {
+    background: linear-gradient(
+      0deg,
+      rgba(239, 225, 208, 0.94) 0%,
+      rgba(239, 225, 208, 0.78) 45%,
+      rgba(239, 225, 208, 0.12) 100%
+    );
+  }
+
+  .hero-content {
+    width: 100%;
+    max-width: 560px;
+    margin: 0 auto;
+    padding: 145px 17px 55px;
+    text-align: center;
+  }
+
+  .hero-kicker {
+    margin-bottom: 10px;
+    font-size: 10px;
+  }
+
+  .hero-content h1 {
+    font-size: clamp(29px, 8vw, 36px);
+    line-height: 1.35;
+  }
+
+  .hero-content p {
+    margin: 10px 0 17px;
+    font-size: 11px;
+    line-height: 1.9;
+  }
+
+  .hero-cta {
+    min-width: 165px;
+    min-height: 44px;
+  }
+
+  .hero-pagination {
+    bottom: 14px;
+  }
+
+  .hero-caption {
+    display: none;
+  }
+
+  /* الأقسام */
+  .section-wrap {
+    width: calc(100% - 30px);
+  }
+
+  .category-section {
+    padding-top: 40px;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .category-card {
+    min-height: 185px;
+  }
+
+  .category-card:last-child {
+    grid-column: 1 / -1;
+    min-height: 165px;
+  }
+
+  /* شريط المزايا */
+  .benefits-bar {
+    width: 100%;
+    grid-template-columns: 1fr;
+    padding: 8px 18px;
+  }
+
+  .benefit {
+    justify-content: flex-start;
+    border-left: 0;
+  }
+
+  /* المنتجات */
+  .products-section {
+    padding-top: 45px;
+    padding-bottom: 45px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 10px;
+  }
+
+  .product-image-wrap {
+    aspect-ratio: 4 / 4.7;
+  }
+
+  .quick-add {
+    opacity: 1;
+    transform: none;
+  }
+
+  .filter-pills {
+    flex-wrap: wrap;
+  }
+
+  /* العروض */
+  .offer-banner {
+    width: calc(100% - 30px);
+    min-height: 240px;
+    padding: 25px 17px;
+  }
+
+  .offer-banner h2 {
+    font-size: 23px;
+  }
+
+  .offer-seal {
+    width: 78px;
+    height: 78px;
+    flex: 0 0 78px;
+  }
+
+  /* النشرة */
+  .newsletter {
+    align-items: flex-start;
+    flex-direction: column;
+    padding-bottom: 40px;
+  }
+
+  .newsletter .button {
+    width: 100%;
+  }
+
+  /* الفوتر */
+  .footer-main {
+    width: calc(100% - 34px);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 15px;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+
+  .footer-contact {
+    grid-column: auto;
+  }
+
+  /* زر واتساب */
+  .whatsapp-float {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom));
+    z-index: 50;
+  }
+
+  /* لوحة الإدارة */
+  .admin-sidebar {
+    width: 100%;
+    height: auto;
+  }
+
+  .admin-main {
+    width: 100%;
+    padding: 20px 12px;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-panel {
+    width: 100%;
+    padding: 13px;
+  }
+
+  .orders-table-wrap {
+    overflow-x: auto;
+  }
+
+  .admin-product-row {
+    grid-template-columns: 43px minmax(70px, 1fr) 75px 30px 30px;
+    gap: 6px;
+  }
+
+  /* نافذة إضافة المنتج */
+  .modal-layer {
+    padding: 10px;
+  }
+
+  .product-modal {
+    width: 100%;
+    max-height: 90dvh;
+    overflow-y: auto;
+    padding: 15px;
+  }
+
+  .form-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+/* الهواتف الصغيرة جداً */
+@media (max-width: 380px) {
+
+  .site-header {
+    padding-right: 9px;
+    padding-left: 9px;
+  }
+
+  .brand-copy strong {
+    font-size: 14px;
+  }
+
+  .hero-section {
+    min-height: 410px;
+  }
+
+  .hero-content {
+    padding: 125px 13px 50px;
+  }
+
+  .hero-content h1 {
+    font-size: 29px;
+  }
+
+  .hero-content p {
+    font-size: 10px;
+  }
+
+  .section-wrap {
+    width: calc(100% - 24px);
+  }
+
+  .category-card {
+    min-height: 160px;
+  }
+
+  .products-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .products-heading .text-link {
+    margin-top: 0;
+  }
+
+  .offer-seal {
+    width: 65px;
+    height: 65px;
+    flex-basis: 65px;
+  }
+
+}
+
+/* الشاشات الكبيرة */
+@media (min-width: 1200px) {
+
+  .hero-section {
+    min-height: 510px;
+  }
+
+  .category-card {
+    min-height: 240px;
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 26px 20px;
+  }
+
+}
